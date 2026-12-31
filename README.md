@@ -11,6 +11,13 @@ pseudonymization for local-first AI assistants.
 
 The project is designed as a standalone, model-agnostic
 component that can be integrated into different AI systems.
+
+## Research Roadmap
+
+The [PII detection roadmap](docs/research-roadmap.md) starts with a
+character-level BiLSTM–CRF and tests whether a convolutional layer can
+improve entity boundaries in conversational Chinese and English.
+
 ## License
 
 [MIT + No Capture License (MITNC-1.1)](LICENSE)
