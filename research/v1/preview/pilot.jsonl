@@ -1,0 +1,96 @@
+{"lang":"zh","source":"pilot","text":"📣 让小岚自己跟你说吧","spans":[[3,5,"PER"]]}
+{"lang":"zh","source":"pilot","text":"📣 让白宁自己跟你说吧","spans":[[3,5,"PER"]]}
+{"lang":"zh","source":"pilot","text":"📣 让阿禾自己跟你说吧","spans":[[3,5,"PER"]]}
+{"lang":"zh","source":"pilot","text":"📣 让方夏自己跟你说吧","spans":[[3,5,"PER"]]}
+{"lang":"en","source":"pilot","text":"📣 Let Ivy Wood explain.","spans":[[6,14,"PER"]]}
+{"lang":"en","source":"pilot","text":"📣 Let Mila Reed explain.","spans":[[6,15,"PER"]]}
+{"lang":"en","source":"pilot","text":"📣 Let Jo explain.","spans":[[6,8,"PER"]]}
+{"lang":"en","source":"pilot","text":"📣 Let Mae explain.","spans":[[6,9,"PER"]]}
+{"lang":"mix","source":"pilot","text":"📣 让小岚来 explain 吧","spans":[[3,5,"PER"]]}
+{"lang":"mix","source":"pilot","text":"📣 让Mila Reed来 explain 吧","spans":[[3,12,"PER"]]}
+{"lang":"mix","source":"pilot","text":"📣 让阿禾来 explain 吧","spans":[[3,5,"PER"]]}
+{"lang":"mix","source":"pilot","text":"📣 让Mae来 explain 吧","spans":[[3,6,"PER"]]}
+{"lang":"zh","source":"pilot","text":"我从西宁出发，别等我","spans":[[2,4,"LOC"]]}
+{"lang":"zh","source":"pilot","text":"我从海口出发，别等我","spans":[[2,4,"LOC"]]}
+{"lang":"zh","source":"pilot","text":"我从郑州出发，别等我","spans":[[2,4,"LOC"]]}
+{"lang":"zh","source":"pilot","text":"我从南宁出发，别等我","spans":[[2,4,"LOC"]]}
+{"lang":"en","source":"pilot","text":"I'm leaving from New Haven, don't wait.","spans":[[17,26,"LOC"]]}
+{"lang":"en","source":"pilot","text":"I'm leaving from Dublin, don't wait.","spans":[[17,23,"LOC"]]}
+{"lang":"en","source":"pilot","text":"I'm leaving from Berlin, don't wait.","spans":[[17,23,"LOC"]]}
+{"lang":"en","source":"pilot","text":"I'm leaving from Paris, don't wait.","spans":[[17,22,"LOC"]]}
+{"lang":"mix","source":"pilot","text":"我从New Haven出发，don't wait","spans":[[2,11,"LOC"]]}
+{"lang":"mix","source":"pilot","text":"我从海口出发，don't wait","spans":[[2,4,"LOC"]]}
+{"lang":"mix","source":"pilot","text":"我从Berlin出发，don't wait","spans":[[2,8,"LOC"]]}
+{"lang":"mix","source":"pilot","text":"我从南宁出发，don't wait","spans":[[2,4,"LOC"]]}
+{"lang":"zh","source":"pilot","text":"简历里留的是ink.38@example.org，对吗？","spans":[[6,24,"EMAIL"]]}
+{"lang":"zh","source":"pilot","text":"简历里留的是ink.55@example.com，对吗？","spans":[[6,24,"EMAIL"]]}
+{"lang":"zh","source":"pilot","text":"简历里留的是ink.72@inbox.test，对吗？","spans":[[6,23,"EMAIL"]]}
+{"lang":"zh","source":"pilot","text":"简历里留的是ink.89@example.org，对吗？","spans":[[6,24,"EMAIL"]]}
+{"lang":"en","source":"pilot","text":"Did I put ink.38@example.org on my CV?","spans":[[10,28,"EMAIL"]]}
+{"lang":"en","source":"pilot","text":"Did I put ink.55@example.com on my CV?","spans":[[10,28,"EMAIL"]]}
+{"lang":"en","source":"pilot","text":"Did I put ink.72@inbox.test on my CV?","spans":[[10,27,"EMAIL"]]}
+{"lang":"en","source":"pilot","text":"Did I put ink.89@example.org on my CV?","spans":[[10,28,"EMAIL"]]}
+{"lang":"mix","source":"pilot","text":"CV 里留的是ink.38@example.org吗？","spans":[[7,25,"EMAIL"]]}
+{"lang":"mix","source":"pilot","text":"CV 里留的是ink.55@example.com吗？","spans":[[7,25,"EMAIL"]]}
+{"lang":"mix","source":"pilot","text":"CV 里留的是ink.72@inbox.test吗？","spans":[[7,24,"EMAIL"]]}
+{"lang":"mix","source":"pilot","text":"CV 里留的是ink.89@example.org吗？","spans":[[7,25,"EMAIL"]]}
+{"lang":"zh","source":"pilot","text":"能给+1 202-555-0138发个短信吗？","spans":[[2,17,"PHONE"]]}
+{"lang":"zh","source":"pilot","text":"能给2025550155发个短信吗？","spans":[[2,12,"PHONE"]]}
+{"lang":"zh","source":"pilot","text":"能给(202) 555-0172发个短信吗？","spans":[[2,16,"PHONE"]]}
+{"lang":"zh","source":"pilot","text":"能给202-555-0189发个短信吗？","spans":[[2,14,"PHONE"]]}
+{"lang":"en","source":"pilot","text":"Could you text +1 202-555-0138?","spans":[[15,30,"PHONE"]]}
+{"lang":"en","source":"pilot","text":"Could you text 2025550155?","spans":[[15,25,"PHONE"]]}
+{"lang":"en","source":"pilot","text":"Could you text (202) 555-0172?","spans":[[15,29,"PHONE"]]}
+{"lang":"en","source":"pilot","text":"Could you text 202-555-0189?","spans":[[15,27,"PHONE"]]}
+{"lang":"mix","source":"pilot","text":"给+1 202-555-0138发个 text 好吗？","spans":[[1,16,"PHONE"]]}
+{"lang":"mix","source":"pilot","text":"给2025550155发个 text 好吗？","spans":[[1,11,"PHONE"]]}
+{"lang":"mix","source":"pilot","text":"给(202) 555-0172发个 text 好吗？","spans":[[1,15,"PHONE"]]}
+{"lang":"mix","source":"pilot","text":"给202-555-0189发个 text 好吗？","spans":[[1,13,"PHONE"]]}
+{"lang":"zh","source":"pilot","text":"收件人：小岚 <ink.38@example.org>","spans":[[4,6,"PER"],[8,26,"EMAIL"]]}
+{"lang":"zh","source":"pilot","text":"收件人：白宁 <ink.55@example.com>","spans":[[4,6,"PER"],[8,26,"EMAIL"]]}
+{"lang":"zh","source":"pilot","text":"收件人：阿禾 <ink.72@inbox.test>","spans":[[4,6,"PER"],[8,25,"EMAIL"]]}
+{"lang":"zh","source":"pilot","text":"收件人：方夏 <ink.89@example.org>","spans":[[4,6,"PER"],[8,26,"EMAIL"]]}
+{"lang":"en","source":"pilot","text":"Recipient: Ivy Wood <ink.38@example.org>","spans":[[11,19,"PER"],[21,39,"EMAIL"]]}
+{"lang":"en","source":"pilot","text":"Recipient: Mila Reed <ink.55@example.com>","spans":[[11,20,"PER"],[22,40,"EMAIL"]]}
+{"lang":"en","source":"pilot","text":"Recipient: Jo <ink.72@inbox.test>","spans":[[11,13,"PER"],[15,32,"EMAIL"]]}
+{"lang":"en","source":"pilot","text":"Recipient: Mae <ink.89@example.org>","spans":[[11,14,"PER"],[16,34,"EMAIL"]]}
+{"lang":"mix","source":"pilot","text":"收件人是小岚，email <ink.38@example.org>","spans":[[4,6,"PER"],[14,32,"EMAIL"]]}
+{"lang":"mix","source":"pilot","text":"收件人是Mila Reed，email <ink.55@example.com>","spans":[[4,13,"PER"],[21,39,"EMAIL"]]}
+{"lang":"mix","source":"pilot","text":"收件人是阿禾，email <ink.72@inbox.test>","spans":[[4,6,"PER"],[14,31,"EMAIL"]]}
+{"lang":"mix","source":"pilot","text":"收件人是Mae，email <ink.89@example.org>","spans":[[4,7,"PER"],[15,33,"EMAIL"]]}
+{"lang":"zh","source":"pilot","text":"人在西宁，有事拨+1 202-555-0138","spans":[[2,4,"LOC"],[8,23,"PHONE"]]}
+{"lang":"zh","source":"pilot","text":"人在海口，有事拨2025550155","spans":[[2,4,"LOC"],[8,18,"PHONE"]]}
+{"lang":"zh","source":"pilot","text":"人在郑州，有事拨(202) 555-0172","spans":[[2,4,"LOC"],[8,22,"PHONE"]]}
+{"lang":"zh","source":"pilot","text":"人在南宁，有事拨202-555-0189","spans":[[2,4,"LOC"],[8,20,"PHONE"]]}
+{"lang":"en","source":"pilot","text":"In New Haven now, ring +1 202-555-0138 if needed.","spans":[[3,12,"LOC"],[23,38,"PHONE"]]}
+{"lang":"en","source":"pilot","text":"In Dublin now, ring 2025550155 if needed.","spans":[[3,9,"LOC"],[20,30,"PHONE"]]}
+{"lang":"en","source":"pilot","text":"In Berlin now, ring (202) 555-0172 if needed.","spans":[[3,9,"LOC"],[20,34,"PHONE"]]}
+{"lang":"en","source":"pilot","text":"In Paris now, ring 202-555-0189 if needed.","spans":[[3,8,"LOC"],[19,31,"PHONE"]]}
+{"lang":"mix","source":"pilot","text":"我在New Haven，有事 call +1 202-555-0138","spans":[[2,11,"LOC"],[20,35,"PHONE"]]}
+{"lang":"mix","source":"pilot","text":"我在海口，有事 call 2025550155","spans":[[2,4,"LOC"],[13,23,"PHONE"]]}
+{"lang":"mix","source":"pilot","text":"我在Berlin，有事 call (202) 555-0172","spans":[[2,8,"LOC"],[17,31,"PHONE"]]}
+{"lang":"mix","source":"pilot","text":"我在南宁，有事 call 202-555-0189","spans":[[2,4,"LOC"],[13,25,"PHONE"]]}
+{"lang":"zh","source":"pilot","text":"订单号是 2026-24-001","spans":[]}
+{"lang":"zh","source":"pilot","text":"订单号是 2026-25-001","spans":[]}
+{"lang":"zh","source":"pilot","text":"订单号是 2026-26-001","spans":[]}
+{"lang":"zh","source":"pilot","text":"订单号是 2026-27-001","spans":[]}
+{"lang":"en","source":"pilot","text":"Order ID: 2026-24-001","spans":[]}
+{"lang":"en","source":"pilot","text":"Order ID: 2026-25-001","spans":[]}
+{"lang":"en","source":"pilot","text":"Order ID: 2026-26-001","spans":[]}
+{"lang":"en","source":"pilot","text":"Order ID: 2026-27-001","spans":[]}
+{"lang":"mix","source":"pilot","text":"订单 ID 是 2026-24-001","spans":[]}
+{"lang":"mix","source":"pilot","text":"订单 ID 是 2026-25-001","spans":[]}
+{"lang":"mix","source":"pilot","text":"订单 ID 是 2026-26-001","spans":[]}
+{"lang":"mix","source":"pilot","text":"订单 ID 是 2026-27-001","spans":[]}
+{"lang":"zh","source":"pilot","text":"保留原文中的 [EMAIL_24]。","spans":[]}
+{"lang":"zh","source":"pilot","text":"保留原文中的 [EMAIL_25]。","spans":[]}
+{"lang":"zh","source":"pilot","text":"保留原文中的 [EMAIL_26]。","spans":[]}
+{"lang":"zh","source":"pilot","text":"保留原文中的 [EMAIL_27]。","spans":[]}
+{"lang":"en","source":"pilot","text":"Keep [EMAIL_24] as written.","spans":[]}
+{"lang":"en","source":"pilot","text":"Keep [EMAIL_25] as written.","spans":[]}
+{"lang":"en","source":"pilot","text":"Keep [EMAIL_26] as written.","spans":[]}
+{"lang":"en","source":"pilot","text":"Keep [EMAIL_27] as written.","spans":[]}
+{"lang":"mix","source":"pilot","text":"请保留 placeholder [EMAIL_24]。","spans":[]}
+{"lang":"mix","source":"pilot","text":"请保留 placeholder [EMAIL_25]。","spans":[]}
+{"lang":"mix","source":"pilot","text":"请保留 placeholder [EMAIL_26]。","spans":[]}
+{"lang":"mix","source":"pilot","text":"请保留 placeholder [EMAIL_27]。","spans":[]}

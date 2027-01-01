@@ -1,0 +1,8 @@
+# Fictional format examples. Write new messages for an independent test.
++ 📣给{PER|小禾}发一份{LOC|伦敦}的行程
++ 订票确认发到{EMAIL|seat@example.org}，谢谢
++ Can you ask {PER|Nia Lake} to call {PHONE|+1 212 555 0145}?
++ 帮我把 boarding pass 上的护照号 {PASSPORT|QX0000099} 隐去
++ 表里身份证填的是{ID_CARD|000000000000000000}，信用卡号填的是{CREDIT_CARD|4000 0000 0000 0001}
+- 明早出门记得带伞
+- Can I change order 12345678901?

@@ -1,0 +1,90 @@
+{"lang":"zh","source":"note_person","text":"药店那袋东西是给许闻笙的，我塞他车篮里了，跟他说一声","spans":[[8,11,"PER"]]}
+{"lang":"zh","source":"note_person","text":"小榛也算一个，之前问她的时候她在上课","spans":[[0,2,"PER"]]}
+{"lang":"zh","source":"note_person","text":"帮我想个开场吧。我跟葛冬遥都两年没联系了，上来就问租房怪尴尬的","spans":[[10,13,"PER"]]}
+{"lang":"zh","source":"note_person","text":"跟钟栖月约周四那事儿我给忘了……现在问还来得及吗","spans":[[1,4,"PER"]]}
+{"lang":"zh","source":"note_person","text":"多打了份饭，有人看见阿荻没","spans":[[10,12,"PER"]]}
+{"lang":"zh","source":"note_person","text":"别写全名，杯子上写个栀栀就够了","spans":[[10,12,"PER"]]}
+{"lang":"zh","source":"note_person","text":"啊我想起来了 教我们拼那个的是孟闻溪","spans":[[15,18,"PER"]]}
+{"lang":"zh","source":"note_person","text":"视频最后喊边可原那声有点儿响，能调小一点吗","spans":[[5,8,"PER"]]}
+{"lang":"zh","source":"note_person","text":"帮我把“今晚不过去了”说得客气点，发给伍小棠","spans":[[19,22,"PER"]]}
+{"lang":"zh","source":"note_person","text":"钥匙交接的是迟望舒来着？","spans":[[6,9,"PER"]]}
+{"lang":"zh","source":"note_person","text":"昨晚那个梗我还是没看懂，顾檬在笑啥呀","spans":[[12,14,"PER"]]}
+{"lang":"zh","source":"note_person","text":"书扉页上签的湛之禾，最后一个字能认出来吗","spans":[[6,9,"PER"]]}
+{"lang":"zh","source":"note_group","text":"上次说接力那组，苏焕之换到第三棒了，排在谢雨桥前头。重新排一遍让我看看","spans":[[8,11,"PER"],[20,23,"PER"]]}
+{"lang":"zh","source":"note_group","text":"叶寻舟跟我一人出了六十，茅晚宁出了九十，这餐怎么算才平","spans":[[0,3,"PER"],[12,15,"PER"]]}
+{"lang":"zh","source":"note_group","text":"你给余棠枝也发一份吧，就虞沐舟改过那份","spans":[[2,5,"PER"],[12,15,"PER"]]}
+{"lang":"zh","source":"note_group","text":"岑晗予说别急着买，沈书尧手上还留了张券","spans":[[0,3,"PER"],[9,12,"PER"]]}
+{"lang":"zh","source":"note_group","text":"蒋庭舟呢？让他顺便把小槿捎回来","spans":[[0,3,"PER"],[10,12,"PER"]]}
+{"lang":"zh","source":"note_place","text":"这趟到宜宾已经十一点了，站里还有吃的吗","spans":[[3,5,"LOC"]]}
+{"lang":"zh","source":"note_place","text":"去年夏天我是在丹东过的，翻翻那阵拍的照片","spans":[[7,9,"LOC"]]}
+{"lang":"zh","source":"note_place","text":"原来柏临风也在金华啊，怪不得说可以当面给","spans":[[2,5,"PER"],[7,9,"LOC"]]}
+{"lang":"zh","source":"note_place","text":"你帮我把收货城市改了吧。我上周就搬回淄博了","spans":[[18,20,"LOC"]]}
+{"lang":"zh","source":"note_place","text":"不绕去义乌了，从衢州直接回，路上能省多久","spans":[[3,5,"LOC"],[8,10,"LOC"]]}
+{"lang":"zh","source":"note_place","text":"汕尾，尾巴的尾，刚语音转错了","spans":[[0,2,"LOC"]]}
+{"lang":"zh","source":"note_place","text":"我从中山把自行车托运回去合算吗，还是卖了算了","spans":[[2,4,"LOC"]]}
+{"lang":"zh","source":"note_contact","text":"临时加个备注，139 0000 7986这位只收短信","spans":[[7,20,"PHONE"]]}
+{"lang":"zh","source":"note_contact","text":"翟小汀现在用18100008231，群公告里那个别照抄了","spans":[[0,3,"PER"],[6,17,"PHONE"]]}
+{"lang":"zh","source":"note_contact","text":"后天排练场谁开门啊，我这儿记着150-0000-4917，是这个吗","spans":[[15,28,"PHONE"]]}
+{"lang":"zh","source":"note_contact","text":"来拿猫粮的林芷岑18600007346，送猫砂的于闻津13700007592，别喊反啦","spans":[[5,8,"PER"],[8,19,"PHONE"],[24,27,"PER"],[27,38,"PHONE"]]}
+{"lang":"zh","source":"note_contact","text":"15600009753找卓青枫，要是还占线，隔壁店的柳小韫可以帮忙递话，13200001683","spans":[[0,11,"PHONE"],[12,15,"PER"],[26,29,"PER"],[36,47,"PHONE"]]}
+{"lang":"zh","source":"note_contact","text":"周云丘说把剪完的音频投到sound.room+mix@example.org，主题带上周数","spans":[[0,3,"PER"],[12,38,"EMAIL"]]}
+{"lang":"zh","source":"note_contact","text":"我把电话念慢点，135 0000 2096。刚才中间多说了个零","spans":[[8,21,"PHONE"]]}
+{"lang":"zh","source":"note_contact","text":"我拼一遍啊，kin_45@letters.example，中间那条是下划线","spans":[[6,28,"EMAIL"]]}
+{"lang":"zh","source":"note_contact","text":"误把稿子发给sheet-depot@print.test了，帮我写两句请对方删掉","spans":[[6,28,"EMAIL"]]}
+{"lang":"zh","source":"note_contact","text":"notes37@draft.example这个已经登不进去了。改用pigeon.stamp@desk.test吧","spans":[[0,21,"EMAIL"],[33,55,"EMAIL"]]}
+{"lang":"zh","source":"note_contact","text":"你帮忙把这段通知里的邮箱抹掉再发群里。实习申请寄到 intern-05@sample.invalid，周末前有效","spans":[[26,50,"EMAIL"]]}
+{"lang":"zh","source":"note_document","text":"填参赛资料老卡住，有空瞅一眼么，证件类型选的身份证，填了00009119930321017X","spans":[[28,46,"ID_CARD"]]}
+{"lang":"zh","source":"note_document","text":"给闻敬之订的那张票里，身份证最后几位手滑输反了，应该填000092199912060212，还能改吗","spans":[[1,4,"PER"],[27,45,"ID_CARD"]]}
+{"lang":"zh","source":"note_document","text":"上礼拜换了护照，新的是QZ0274831。我那张机票要重新出吗","spans":[[11,20,"PASSPORT"]]}
+{"lang":"zh","source":"note_document","text":"行程单里护照号码给我涂黑，搜V00005271就找得着","spans":[[14,23,"PASSPORT"]]}
+{"lang":"zh","source":"note_document","text":"预授权是刷的这张信用卡 5000 0000 0000 0175，怎么过了半个月还没退","spans":[[12,31,"CREDIT_CARD"]]}
+{"lang":"en","source":"note_person","text":"I owe Pippa Wells a lift back. Can you work that into the plan?","spans":[[6,17,"PER"]]}
+{"lang":"en","source":"note_person","text":"Did we ever get those bike lights back from Moira Finch?","spans":[[44,55,"PER"]]}
+{"lang":"en","source":"note_person","text":"Tobias Reed has a spare. Let Esme Cairn know before she orders one.","spans":[[0,11,"PER"],[29,39,"PER"]]}
+{"lang":"en","source":"note_person","text":"Can you make a little name tag that says Nell Farrow?","spans":[[41,52,"PER"]]}
+{"lang":"en","source":"note_place","text":"I land in Bologna at midnight with just a backpack. Where can I eat?","spans":[[10,17,"LOC"]]}
+{"lang":"en","source":"note_place","text":"Is a day in Exeter enough? Rory Dale reckons we need two.","spans":[[12,18,"LOC"],[27,36,"PER"]]}
+{"lang":"en","source":"note_contact","text":"+1 415 555 0176 was on a sticky note on the fridge. Who did I save it under?","spans":[[0,15,"PHONE"]]}
+{"lang":"en","source":"note_contact","text":"The lift is broken again. Leave a message for Niles Fox at lift.desk@sample.invalid.","spans":[[46,55,"PER"],[59,83,"EMAIL"]]}
+{"lang":"en","source":"note_contact","text":"Put Orson Shaw down for the first hour on 07700 900723, then Milly Hunt on 07700 900728.","spans":[[4,14,"PER"],[42,54,"PHONE"],[61,71,"PER"],[75,87,"PHONE"]]}
+{"lang":"en","source":"note_document","text":"The scanner read the first letter as a zero. My passport number is O09260513.","spans":[[67,76,"PASSPORT"]]}
+{"lang":"mix","source":"note_person","text":"把陶笙遥加到这个 calendar invite 里，别发给整个组","spans":[[1,4,"PER"]]}
+{"lang":"mix","source":"note_person","text":"Bea Hart刚说她也有一份，你翻一下上周的 meeting notes","spans":[[0,8,"PER"]]}
+{"lang":"mix","source":"note_person","text":"这个 repo 的 access 谁在管？我上次是找谭小榆开的","spans":[[26,29,"PER"]]}
+{"lang":"mix","source":"note_person","text":"栗岚洲那杯换 oat milk，Hattie Nash的照旧","spans":[[0,3,"PER"],[16,27,"PER"]]}
+{"lang":"mix","source":"note_place","text":"我刚从Hull回来，想把那几张照片按拍摄时间排个 slide","spans":[[3,7,"LOC"]]}
+{"lang":"mix","source":"note_place","text":"扬中那家店能 walk in 吗 还是得订","spans":[[0,2,"LOC"]]}
+{"lang":"mix","source":"note_contact","text":"外卖小哥只会讲英文，帮我写句到了就 call +44 7700 900734","spans":[[23,38,"PHONE"]]}
+{"lang":"mix","source":"note_contact","text":"把 caption 改一下，报名的邮箱现在用 tryouts@track.example 了","spans":[[23,44,"EMAIL"]]}
+{"lang":"mix","source":"note_contact","text":"阿棠 17700009653 管灯光，Lottie Fox +44 7700 900731 管 sound，名单上漏了这俩","spans":[[0,2,"PER"],[3,14,"PHONE"],[19,29,"PER"],[30,45,"PHONE"]]}
+{"lang":"mix","source":"note_document","text":"那张 credit card 我找到了，4000-0000-0000-0123，怎么取消挂失","spans":[[20,39,"CREDIT_CARD"]]}
+{"lang":"zh","source":"note_plain","text":"伞放门口晾着了 谁最后走谁带回来","spans":[]}
+{"lang":"zh","source":"note_plain","text":"我一下车就饿，车上明明刚吃过","spans":[]}
+{"lang":"zh","source":"note_plain","text":"室友那份别加冰啊，他还咳呢","spans":[]}
+{"lang":"zh","source":"note_plain","text":"你帮我把“收到”写得稍微热情一点行不","spans":[]}
+{"lang":"zh","source":"note_plain","text":"我报的是周六上午的，系统给我排到周四去了","spans":[]}
+{"lang":"zh","source":"note_plain","text":"能把刚才那行删掉吗 后面有个错别字","spans":[]}
+{"lang":"zh","source":"note_plain","text":"你听这个声音，像不像洗衣机里卡了枚硬币","spans":[]}
+{"lang":"zh","source":"note_plain","text":"楼下等，灰外套，拎个黄袋子","spans":[]}
+{"lang":"zh","source":"note_plain","text":"咱妈说了今天别点菜，冰箱还一堆呢","spans":[]}
+{"lang":"zh","source":"note_plain","text":"十一点二十的闹钟怎么没响呀","spans":[]}
+{"lang":"zh","source":"note_plain","text":"早知道骑车过来了，两站路堵这么久","spans":[]}
+{"lang":"zh","source":"note_plain","text":"你看看附件，信用卡那栏空着可以交吗","spans":[]}
+{"lang":"zh","source":"note_plain","text":"我还以为是电话呢，点进去是个空白页","spans":[]}
+{"lang":"zh","source":"note_plain","text":"联系人这几行能不能加粗一点","spans":[]}
+{"lang":"zh","source":"note_number","text":"退的是第二个包裹，运单 17000008125，另一个我自己留了","spans":[]}
+{"lang":"zh","source":"note_number","text":"买两份面那单结了两次，平台流水号 5000000000009128","spans":[]}
+{"lang":"zh","source":"note_number","text":"QZ8921067 这张取号条还得等多久啊","spans":[]}
+{"lang":"zh","source":"note_number","text":"进度条停在 10988267421 字节半天了","spans":[]}
+{"lang":"zh","source":"note_number","text":"预约编号000000200001016504，我想改去下午","spans":[]}
+{"lang":"zh","source":"note_number","text":"有人把快递单号写成了手机号，麻烦查下订单 18600003941","spans":[]}
+{"lang":"en","source":"note_plain","text":"Can you nudge my flatmate about the bins without sounding annoyed?","spans":[]}
+{"lang":"en","source":"note_plain","text":"Drop the first line. I'll put my email underneath later.","spans":[]}
+{"lang":"en","source":"note_plain","text":"Tea's in the little tin next to the kettle.","spans":[]}
+{"lang":"en","source":"note_number","text":"Still waiting on item 4155550185, the one with the blue lid.","spans":[]}
+{"lang":"en","source":"note_number","text":"Did the shop ever refund receipt K00137720?","spans":[]}
+{"lang":"mix","source":"note_plain","text":"把这段改成 casual 一点，发给我同组的人","spans":[]}
+{"lang":"mix","source":"note_plain","text":"我 roommate 今晚不回来了，门记得 lock 一下","spans":[]}
+{"lang":"mix","source":"note_plain","text":"没有 passport 也能先填这个 form 吗","spans":[]}
+{"lang":"mix","source":"note_number","text":"订单 17800005429 那份 extra cheese 没加，能退差价吗","spans":[]}
+{"lang":"mix","source":"note_number","text":"你在 app 上输 reference 5100000000000079 看看，有记录没","spans":[]}

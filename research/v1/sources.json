@@ -1,0 +1,66 @@
+{
+  "cheez-train_rule_zh.jsonl": {
+    "repo": "CheezOne/pii-synthetic-chinese-japanese-korean-english",
+    "revision": "6aaac27b845637b231b5025b7869d1464aa6ea02",
+    "path": "train_rule_zh.jsonl",
+    "sha256": "0d851d1534d4b360ec92b778c8aef7590c28900256c8c7e0ef5b2418a8b04e7a",
+    "rows": 40000,
+    "license": "Apache-2.0"
+  },
+  "cheez-train_llm.jsonl": {
+    "repo": "CheezOne/pii-synthetic-chinese-japanese-korean-english",
+    "revision": "6aaac27b845637b231b5025b7869d1464aa6ea02",
+    "path": "train_llm.jsonl",
+    "sha256": "6c2469c34ad66ac706a0c1ad656b2abd4993566000402e0a07e88c8633875a5d",
+    "rows": 32589,
+    "license": "Apache-2.0"
+  },
+  "cheez-test_rule_zh.jsonl": {
+    "repo": "CheezOne/pii-synthetic-chinese-japanese-korean-english",
+    "revision": "6aaac27b845637b231b5025b7869d1464aa6ea02",
+    "path": "test_rule_zh.jsonl",
+    "sha256": "8920c97093ce21f9c2f6e244da67901453a7b27325ffb5f53a6b890437e2e6bb",
+    "rows": 1000,
+    "license": "Apache-2.0"
+  },
+  "cheez-test_llm.jsonl": {
+    "repo": "CheezOne/pii-synthetic-chinese-japanese-korean-english",
+    "revision": "6aaac27b845637b231b5025b7869d1464aa6ea02",
+    "path": "test_llm.jsonl",
+    "sha256": "3de8c2bd124590ce470e957c1158953f392edab47cc4fd8a27102f87bedade62",
+    "rows": 703,
+    "license": "Apache-2.0"
+  },
+  "seatbelt-digit_contrast.jsonl": {
+    "repo": "cjhwong/seatbelt-pii-tagger-data",
+    "revision": "c4cb9c022a8d9e19bb39c53f232f4c7cce947270",
+    "path": "synthetic/digit_contrast/train.jsonl",
+    "sha256": "a090846a18761e96f60662dfc00492899b76ad9d5ad51d0f26ea0d253650fca6",
+    "rows": 10000,
+    "license": "Apache-2.0"
+  },
+  "seatbelt-field_contrast.jsonl": {
+    "repo": "cjhwong/seatbelt-pii-tagger-data",
+    "revision": "c4cb9c022a8d9e19bb39c53f232f4c7cce947270",
+    "path": "synthetic/field_contrast/train.jsonl",
+    "sha256": "ec1d81db000ab4c58919a40614983e90d6c325f8672e1812ccc89e24f9101b8b",
+    "rows": 10000,
+    "license": "Apache-2.0"
+  },
+  "chat-pii_bench_zh_chat.jsonl": {
+    "repo": "wan9yu/pii-bench-zh",
+    "revision": "c350b94897af668517ff5de237d89f2ce2eaa6f0",
+    "path": "data/pii_bench_zh_chat.jsonl",
+    "sha256": "4ddacd78dfac49b723032de5e1c29c432a44049245e03a8ea960c86bbf3b765c",
+    "rows": 3000,
+    "license": "Apache-2.0"
+  },
+  "hard-test.jsonl": {
+    "repo": "aitrainingdatabroker/pii-span-benchmark-hard",
+    "revision": "afc86eacc25339c8da2c0aefdff0712fae84484d",
+    "path": "data/test.jsonl",
+    "sha256": "d21e5535128bcf8638814fe798eb1cc7b71f9d4908ea091d82b49c8a24034181",
+    "rows": 240,
+    "license": "CC-BY-4.0"
+  }
+}
